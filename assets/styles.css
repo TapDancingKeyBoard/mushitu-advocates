@@ -414,3 +414,15 @@ section { padding: 112px 0; }
   .nav { top: 76px; }
 }
 @media (max-width: 820px) { .site-header { position: sticky; } }
+
+/* ---- Photography ---- */
+.img-hero { position: relative; background: linear-gradient(90deg, rgba(6,41,79,.94) 0%, rgba(6,41,79,.82) 55%, rgba(6,41,79,.55) 100%), var(--img) center/cover no-repeat; padding: 120px 0 104px; }
+.img-hero h1 { color: #fff; }
+.img-hero .eyebrow { color: #A9CBE4; }
+.img-hero .lead { color: rgba(255,255,255,.85) !important; }
+.cta-img { background: linear-gradient(90deg, rgba(6,41,79,.95) 0%, rgba(6,41,79,.85) 60%, rgba(6,41,79,.7) 100%), url(bg-lusaka.jpg) center 70%/cover no-repeat; }
+@media (max-width: 820px) { .img-hero { padding: 80px 0 72px; background: linear-gradient(rgba(6,41,79,.88), rgba(6,41,79,.88)), var(--img) center/cover no-repeat; } }
+.img-hero, .img-hero[style] { background-color: #06294F; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.img-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,41,79,.94) 0%, rgba(6,41,79,.82) 55%, rgba(6,41,79,.5) 100%); }
+.img-hero .wrap { position: relative; }
+@media (max-width: 820px) { .img-hero::before { background: rgba(6,41,79,.86); } }
